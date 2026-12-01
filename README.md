@@ -1,5 +1,8 @@
 # Тестовый проект для отработки навыков Backend разработки.
-## Технологический стек: C#, ASP.NET, REST API, PostgreSQL, JavaScript, HTML.
+## Технологический стек
+Frontend: HTML, JavaScript.
+Backend: C#, ASP.NET, REST API.
+Database: PostgreSQL.
 ## Как запустить:
 1. Выполните SQL-Скрипт для создания таблицы users. Файл FirstProject/Database/schema.sql
 2. Вставьте данные для подключения к вашей БД. Изменить данные в файле FirstProject/Backend/appsettings.json
